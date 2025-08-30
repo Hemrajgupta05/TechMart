@@ -77,7 +77,7 @@ export const AddProductForm = () => {
   return (
     <Dialog open={isOpen} onOpenChange={setIsOpen}>
       <DialogTrigger asChild>
-        <Button className="bg-gradient-accent hover:bg-accent-hover transition-all duration-300">
+        <Button className="bg-white/20 hover:bg-white/30 backdrop-blur-sm border border-white/30 text-white font-semibold px-6 py-3 rounded-xl transition-all duration-300 hover:scale-105 hover:shadow-lg hover:shadow-white/20">
           <Plus className="h-4 w-4 mr-2" />
           Add Product
         </Button>
