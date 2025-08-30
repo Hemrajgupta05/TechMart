@@ -1,0 +1,17 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Shopping bag shape -->
+  <path d="M60 40C60 35.5817 63.5817 32 68 32H132C136.418 32 140 35.5817 140 40V48H60V40Z" fill="#3b82f6"/>
+  <path d="M50 48H150V160C150 165.523 145.523 170 140 170H60C54.4772 170 50 165.523 50 160V48Z" fill="#3b82f6"/>
+  
+  <!-- Bag handles -->
+  <path d="M70 48C70 45.7909 71.7909 44 74 44H126C128.209 44 130 45.7909 130 48V56H70V48Z" fill="#1d4ed8"/>
+  
+  <!-- TechMart text -->
+  <text x="100" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1e40af">TechMart</text>
+  
+  <!-- Decorative tech elements -->
+  <circle cx="80" cy="80" r="4" fill="#60a5fa"/>
+  <circle cx="120" cy="80" r="4" fill="#60a5fa"/>
+  <rect x="85" y="100" width="30" height="4" rx="2" fill="#60a5fa"/>
+  <rect x="85" y="110" width="20" height="4" rx="2" fill="#60a5fa"/>
+</svg>
